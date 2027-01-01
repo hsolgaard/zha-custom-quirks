@@ -37,7 +37,10 @@ They come out of my two projects:
 
 ## Status
 
-- SNZB-01M: submitted to zha-device-handlers.
-- SNZB-01P and RS-R03AZG: to be submitted.
+- SNZB-01M: tested on my own Orbs. Submitted to ZHA as [zha-device-handlers #6149](https://github.com/zigpy/zha-device-handlers/pull/6149).
+- RS-R03AZG: tested on my own rocker. Submitted to ZHA as [zha-device-handlers #6150](https://github.com/zigpy/zha-device-handlers/pull/6150).
+- SNZB-01P: not yet tested on a device, so not submitted yet.
 
-Tested on my own devices with ZHA. Use at your own risk, and please share what you find: a binding test or a scan from your setup helps everyone, through [ZHA Bindings Manager](https://github.com/hsolgaard/zha-bindings-manager-integration) or the [contribute page](https://zigbee.solgaard.uk/contribute.html).
+Once a change is built into ZHA, remove the custom file for that device. If you keep it, the SNZB-01M's setting shows up twice, because the names differ slightly.
+
+Tested with ZHA only. Use at your own risk, and please share what you find: a binding test or a scan from your setup helps everyone, through [ZHA Bindings Manager](https://github.com/hsolgaard/zha-bindings-manager-integration) or the [contribute page](https://zigbee.solgaard.uk/contribute.html).
